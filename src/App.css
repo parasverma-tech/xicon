@@ -357,3 +357,91 @@ footer span {
     min-height: 125px;
   }
 }
+
+.icon-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #211b35;
+  color: white;
+  padding: 35px;
+  border-radius: 18px;
+  text-align: center;
+  width: 300px;
+  position: relative;
+  border: 1px solid #8b5cf6;
+}
+
+.modal-actions {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 2;
+}
+
+.modal-actions .modal-action-btn {
+  position: static;
+  background: transparent;
+  color: white;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+}
+
+.modal-actions .modal-action-btn:hover {
+  color: #c084fc;
+}
+
+.modal-icon {
+  margin: 25px 0;
+  color: #c084fc;
+}
+
+.modal-icon svg {
+  width: 70px;
+  height: 70px;
+}
+
+.copy-toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #163d2b;
+  color: #4ade80;
+  padding: 14px 22px;
+  border: 1px solid #4ade80;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  z-index: 9999;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  animation: toastSlide 0.3s ease;
+}
+
+@keyframes toastSlide {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
